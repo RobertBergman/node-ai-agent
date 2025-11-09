@@ -1,0 +1,29 @@
+{
+  "theme": "default",
+  "prompt": "enhanced",
+  "colors": true,
+  "animations": true,
+  "confirmEdits": true,
+  "autoSave": true,
+  "autosaveInterval": 30,
+  "multilineDefault": false,
+  "historySize": 100,
+  "defaultModel": "minimax/minimax-m2:free",
+  "maxTokens": 1000,
+  "temperature": 0.2,
+  "enableTools": true,
+  "enableHooks": true,
+  "hookTimeout": 10,
+  "defaultFileEncoding": "utf8",
+  "createBackups": true,
+  "backupDirectory": ".backups",
+  "enableFileIndexing": false,
+  "indexDirectory": ".index",
+  "cacheSize": 100,
+  "maxConcurrentTasks": 3,
+  "custom": {
+    "welcome": true,
+    "showStats": false,
+    "autoComplete": true
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": "llm-agent",
+  "version": "1.0.0",
+  "description": "Simple LLM Agent with SOLID Principles - TypeScript Edition",
+  "main": "dist/runners/unifiedMain.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/runners/unifiedMain.js",
+    "dev": "tsx src/runners/unifiedMain.ts",
+    "custom": "tsx src/runners/customCLI.ts",
+    "enhanced": "tsx src/runners/enhancedMain.ts",
+    "enhanced:verbose": "tsx src/runners/enhancedMain.ts --verbose",
+    "enhanced:config": "tsx src/runners/enhancedMain.ts --config .claude/settings.json",
+    "demo:enhanced": "tsx src/runners/cliDemo.ts",
+    "demo:enhanced:auto": "tsx src/runners/cliDemo.ts --auto",
+    "demo:enhanced:manual": "tsx src/runners/cliDemo.ts --manual",
+    "demo:perplexity": "tsx src/examples/perplexityDemo.ts",
+    "demo:perplexity:interactive": "tsx src/examples/perplexityDemo.ts --interactive",
+    "demo:claude-like": "tsx src/examples/codeAssistantDemo.ts",
+    "demo:claude-like:all": "tsx src/examples/codeAssistantDemo.ts all",
+    "demo:claude-like:interactive": "tsx src/examples/codeAssistantDemo.ts interactive",
+    "demo:claude-like:capabilities": "tsx src/examples/codeAssistantDemo.ts capabilities",
+    "demo:claude-like:review": "tsx src/examples/codeAssistantDemo.ts review",
+    "demo:claude-like:debug": "tsx src/examples/codeAssistantDemo.ts debug",
+    "demo:claude-like:refactor": "tsx src/examples/codeAssistantDemo.ts refactor",
+    "demo:claude-like:optimize": "tsx src/examples/codeAssistantDemo.ts optimize",
+    "demo:claude-like:docs": "tsx src/examples/codeAssistantDemo.ts docs",
+    "demo:claude-like:test": "tsx src/examples/codeAssistantDemo.ts test",
+    "demo:claude-like:architecture": "tsx src/examples/codeAssistantDemo.ts architecture",
+    "demo:new-features": "tsx src/examples/newFeaturesDemo.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:unit": "vitest run src/__tests__/unit",
+    "test:integration": "vitest run src/__tests__/integration",
+    "test:coverage": "vitest run --coverage"
+  },
+  "keywords": [
+    "llm",
+    "agent",
+    "ai",
+    "solid",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@vitest/coverage-v8": "^4.0.8",
+    "patch-package": "^8.0.1",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^4.0.8"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "openai": "^4.0.0"
+  }
+}
